@@ -3,15 +3,18 @@
   "versionName": "1.1.8",
   "apkUrl": "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
   "apkMirrors": [
+    "https://ghfast.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
+    "https://gh.nxnow.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
+    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
+    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
     "https://gh-proxy.org/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
     "https://gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://ghfast.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
+    "https://gh.chjina.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
     "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin"
   ],
-  "sizeBytes": 492632888,
-  "sha256": "9fc870419075c36c910007bf94b88af239532b8dd6627d95bcf6529471b65290",
+  "sizeBytes": 492672480,
+  "sha256": "6a14ad0dc72f3f3dc0b023249f308914a708438f3875812ce66fc88afe77f9bd",
   "forceUpdate": false,
-  "changelog": "1. 关闭 URP RenderGraph 兼容模式，尝试修复部分荣耀/华为机型紫屏蓝屏问题\n2. 设置界面新增开发者诊断入口（带口令保护与一键复制/上报）\n3. 切换至 GitHub 国内多镜像自动加速热更新",
+  "changelog": "1. 关闭 URP RenderGraph 兼容模式，尝试修复部分荣耀/华为机型紫屏蓝屏问题\n2. 设置界面新增开发者诊断入口（口令 3860，支持复制与上报）\n3. 升级为 4 路多镜像并发分片与断点续传热更新，支持 15s 自动切线与取消",
   "diagUploadUrl": ""
 }
