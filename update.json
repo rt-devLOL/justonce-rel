@@ -1,20 +1,20 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
-  "apkUrl": "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
+  "versionCode": 11,
+  "versionName": "1.1.9",
+  "apkUrl": "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
   "apkMirrors": [
-    "https://ghfast.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://gh.nxnow.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://gh-proxy.org/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://gh.chjina.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin",
-    "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.8/OnceJustOnce.bin"
+    "https://ghfast.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+    "https://gh.nxnow.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+    "https://gh-proxy.org/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+    "https://gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+    "https://gh.chjina.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+    "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin"
   ],
-  "sizeBytes": 492672480,
-  "sha256": "6a14ad0dc72f3f3dc0b023249f308914a708438f3875812ce66fc88afe77f9bd",
+  "sizeBytes": 492672472,
+  "sha256": "2536cec307ec87083a969053f7e88752927ec4ff705d9fe1992e4065bacd4d9f",
   "forceUpdate": false,
-  "changelog": "1. 关闭 URP RenderGraph 兼容模式，尝试修复部分荣耀/华为机型紫屏蓝屏问题\n2. 设置界面新增开发者诊断入口（口令 3860，支持复制与上报）\n3. 升级为 4 路多镜像并发分片与断点续传热更新，支持 15s 自动切线与取消",
+  "changelog": "- 渲染图形接口设置全面回归 1.0.0 基线（Vulkan 优先），修复部分机型从 1.0.0 升级后画面全紫的问题\n- 保留多镜像 4 路并发断点续传热更新与设置页渲染诊断功能",
   "diagUploadUrl": ""
 }
