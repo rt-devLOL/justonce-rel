@@ -1,20 +1,20 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.9",
-  "apkUrl": "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
+  "versionCode": 12,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
   "apkMirrors": [
-    "https://ghfast.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
-    "https://gh.nxnow.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
-    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
-    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
-    "https://gh-proxy.org/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
-    "https://gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
-    "https://gh.chjina.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin",
-    "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.1.9/OnceJustOnce.bin"
+    "https://ghfast.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
+    "https://gh.nxnow.top/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
+    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
+    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
+    "https://gh-proxy.org/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
+    "https://gh-proxy.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
+    "https://gh.chjina.com/https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin",
+    "https://github.com/rt-devLOL/justonce-rel/releases/download/v1.2.0/OnceJustOnce.bin"
   ],
-  "sizeBytes": 492672472,
-  "sha256": "2536cec307ec87083a969053f7e88752927ec4ff705d9fe1992e4065bacd4d9f",
+  "sizeBytes": 501971884,
+  "sha256": "bf77cfa40aea488f532e57ae3df0d50b42c1cb3bbdedf0d45f00f8062afeea27",
   "forceUpdate": false,
-  "changelog": "- 渲染图形接口设置全面回归 1.0.0 基线（Vulkan 优先），修复部分机型从 1.0.0 升级后画面全紫的问题\n- 保留多镜像 4 路并发断点续传热更新与设置页渲染诊断功能",
+  "changelog": "- 25 张高分辨率图集与 CG 在保持原像素不变的前提下切换为 ASTC 6x6 硬件压缩，总显存由 5.13 GB 降至 2.28 GB（降幅 55.5%），修复 8G 运存（天玑 7400 等）及荣耀 Vulkan 启动 OOM 闪退\n- 优化启动热更新检查：延迟缩至 1 秒并改为多国内镜像并发竞速拉取（6 秒超时，首包返回即中止其余请求），大幅提速更新弹窗\n- 保留 Vulkan 优先渲染基线、4 路多镜像并发分片断点续传下载与设置页诊断面板",
   "diagUploadUrl": ""
 }
